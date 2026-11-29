@@ -2,6 +2,12 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## November 28, 2026 — Lumen 3.2.4
+
+- **Follow teams from the Sports page:** tap the ☆ next to any team on a game card. Their live score then shows at the top of the player while you watch anything.
+- **Continue Watching on Home is for movies, shows and anime.** Games you watched stay in Continue Watching on the Sports page.
+- **Lumen Wrapped counts movies, shows and anime only.**
+
 ## November 28, 2026 — Lumen 3.2.3
 
 - **Simulcast calendar on Android:** My List → Upcoming → Simulcasts this week, with countdowns and the shows you follow highlighted.
