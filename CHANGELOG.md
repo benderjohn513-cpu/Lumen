@@ -2,6 +2,14 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 2, 2026 — Lumen 3.2.5
+
+- **Picks for your screen:** on an HDR screen Best match prefers HDR and Dolby Vision; on a normal screen a regular file of the same quality wins. Android reads exactly which HDR formats your phone or TV supports.
+- **HDR filter** on every source list: Dolby Vision, HDR10+, HDR10 or SDR only.
+- **A better Best match:** higher-bitrate releases win over squeezed ones, slow add-ons no longer outweigh better files, and a file for a different episode is never picked.
+- **Dolby Vision disc remuxes** play their regular HDR10 picture (no more dark, crushed look), plus an HDR brightness option.
+- **Check for updates** button.
+
 ## November 28, 2026 — Lumen 3.2.4
 
 - **Follow teams from the Sports page:** tap the ☆ next to any team on a game card. Their live score then shows at the top of the player while you watch anything.
