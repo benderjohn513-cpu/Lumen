@@ -2,6 +2,38 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 7, 2026 – Lumen 3.2.6
+
+I'm sorry I was a lazy bum and forgot to fix a lot of bugs. Thank you for your patience! Most of this patch is dedicated to fixing bugs and adding a few new features.
+
+
+- **Lumen Wrapped: story mode and share card:** "Play my year" shows your year as full-screen slides, and "Share card" makes a picture of it to post or send.
+- **More in Wrapped:** longest streak, biggest binge, biggest day, rewatches, the actors and director you watched most, and a comparison with last year.
+- **PC and phone counted together:** with Drive sync on, what you finish on your phone and your PC adds up to one Wrapped.
+- **Only real watches count:** plays under 10 minutes (trailers, clips) are left out of Wrapped, the Diary and the counts, and genres are filled in for every title.
+- **Year-end and monthly recaps:** from December 1, Lumen tells you once that your Wrapped is ready, and each new month starts with a short recap of the last one. Both can be turned off from the pop-up.
+- **Wrapped on Android:** More → Lumen Wrapped.
+- **Screen-share friendly (computers):** if the video shows up black when you share Lumen on Discord or record it with OBS, turn on Settings → Playback → Screen-share friendly, then restart Lumen.
+- **Linux updates itself:** "Update now" downloads the new version, closes Lumen, updates it and opens it again.
+- **Quieter Home:** the "Live & Upcoming Sports" row is off by default. Turn it back on in Settings → Home rows.
+
+**Watch party fixes**
+
+- Friends who join before you pick something now get the title when you start it.
+- A pause or skip right after someone else's is no longer undone.
+- Devices whose clocks don't match no longer keep skipping.
+- A wrong code no longer leaves you stuck "in a party", and errors are clearer.
+- The watching count is right with 3 or more people, and everyone sees who joined or left.
+- Chat messages can be 140 characters, and the Start button can't start two parties.
+
+**Other bug fixes**
+
+- Settings → Appearance had an error that could stop section switches, zoom and the preview from working.
+- The Diary no longer lists sports games, TV channels and short clips, and Your stats no longer count live games as episodes.
+- Actor pages no longer hang on "Finding their work" when Wikidata is slow (there is a Try again button), and roles are right.
+- Android: "More like this" now finds similar titles, search keeps what you typed when you come back from a title, the keyboard's search key closes the keyboard, and the selected "Discover" tab no longer wraps onto two lines.
+- Searching for just "." no longer shows grey boxes (Android) or an empty "Results for" heading (computers).
+
 ## December 2, 2026 — Lumen 3.2.5
 
 - **Picks for your screen:** on an HDR screen Best match prefers HDR and Dolby Vision; on a normal screen a regular file of the same quality wins. Android reads exactly which HDR formats your phone or TV supports.
