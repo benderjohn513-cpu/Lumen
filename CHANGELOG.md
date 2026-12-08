@@ -2,6 +2,14 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 8, 2026 — Lumen 3.2.13
+
+**mpv comes with Lumen everywhere**
+
+- **Mac and Linux:** mpv is now part of the download, so videos that the basic player couldn't decode (HEVC, Dolby, DTS) just play. Nothing to install. The Mac one needs macOS 15 or newer; older Macs can still install mpv themselves.
+- **Windows:** the download has its mpv back (it had been left out of the zip since 3.2.8).
+- **Same tuned settings:** bigger cache and buffer for smooth streaming, plus Picture quality and Anime4K upscaling in Settings → Playback on Mac and Linux too.
+
 ## December 8, 2026 — Lumen 3.2.12
 
 **Fewer "Can't play this here" errors**
