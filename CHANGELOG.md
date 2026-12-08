@@ -2,6 +2,15 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 8, 2026 — Lumen 3.2.12
+
+**Fewer "Can't play this here" errors**
+
+- **Picks files that play:** when Lumen uses its basic player instead of mpv (a Mac or Linux computer without mpv), it now avoids files that player can't decode (HEVC video, Dolby and DTS audio). With mpv nothing changes.
+- **Keeps your place:** a video that stops partway reconnects, or moves to the next good source at the same spot, instead of starting over.
+- **Clearer buttons:** "Pick a source" now opens the source list, and "Close" is now "Exit player".
+- **Get mpv:** Lumen tells you when it's using its basic player, and Settings → Playback shows how to get mpv. Lumen finds it by itself once it's installed.
+
 ## December 8, 2026 — Lumen 3.2.11
 
 - **What's new inside Lumen is up to date:** it now covers everything since 3.2.6 (AniList, airing countdowns, themes, TV fixes), with Try it buttons on PC.
