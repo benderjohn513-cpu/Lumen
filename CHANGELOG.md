@@ -25,6 +25,22 @@ I'm sorry I was a lazy bum and forgot to fix a lot of bugs. Thank you for your p
 - A wrong code no longer leaves you stuck "in a party", and errors are clearer.
 - The watching count is right with 3 or more people, and everyone sees who joined or left.
 - Chat messages can be 140 characters, and the Start button can't start two parties.
+- **Your own language in a watch party:** everyone now opens the host's exact file, so you stay perfectly in sync even while hearing different languages. During a party, pick an audio track in the player (or right-click the party pill on a computer, long-press the party code on a phone).
+- Joining no longer drags everyone to where you last stopped, and a message arriving just after you press play no longer pauses you again.
+- A buffering stall, a source switch or a phone switching players no longer pulls everyone back to the start or pauses them, a skip made while buffering reaches everyone, and a pause during a stall is no longer undone.
+
+**Downloads**
+
+- A download that stalls now restarts by itself instead of sitting stuck.
+- A download cut off by closing Lumen no longer stays in your Downloads folder looking finished.
+- Download season, new-episode downloads and the phone's download list pick a sensible file size instead of a huge remux or season pack.
+
+**Android playback**
+
+- The next episode now plays when the countdown ends (it used to start counting again, and with mpv could close the app).
+- Night mode and Dialogue Boost no longer make videos play silently in mpv.
+- Files with DTS audio switch to mpv instead of playing without sound, and the audio menu shows which track is on.
+- Some titles, like The Matrix, open again.
 
 **Other bug fixes**
 
