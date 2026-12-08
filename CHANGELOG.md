@@ -2,6 +2,12 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 8, 2026 — Lumen 3.2.11
+
+- **What's new inside Lumen is up to date:** it now covers everything since 3.2.6 (AniList, airing countdowns, themes, TV fixes), with Try it buttons on PC.
+- **The update pop-up** now shows the highlights of each new version.
+- **Phone:** More → Connections shows which AniList account you're signed in with.
+
 ## December 8, 2026 — Lumen 3.2.10
 
 **Your own themes, fixed and easier to share**
