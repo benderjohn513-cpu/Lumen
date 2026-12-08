@@ -2,6 +2,40 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 8, 2026 — Lumen 3.2.10
+
+**Your own themes, fixed and easier to share**
+
+- **Theme codes work however they arrive:** paste the whole message a friend sent you (the phone's Share button sends one) or a code split over several lines, on PC or phone.
+- **"Hard to read" warning:** the theme editor tells you when the text colour is too close to the background.
+- **Deleting a theme you weren't using** keeps the theme you're on.
+- **Using the same code twice** on a phone no longer adds the theme twice.
+- **Light themes (Daylight and your own):** title pages, the Home banner, the tip of the day, the phone's tab bar and top bar, descriptions and warnings are all readable now.
+
+## December 8, 2026 — Lumen 3.2.9
+
+**AniList, everywhere**
+
+- **Ratings and status sync:** your rating becomes your AniList score, and Plan to watch, Watching, Completed, On hold and Dropped match your AniList list. Turn it off in Settings → Connections (PC) or More → Connections (phone and TV).
+- **Episodes update your progress:** finishing an episode updates AniList, with start and finish dates, and rewatches are counted.
+- **Bring in your AniList list:** one button adds your statuses and ratings to Lumen.
+- **Anime title pages** show where the show is on your list, when the next episode airs, and what the people you follow thought.
+- **Next-episode countdowns:** Calendar → My AniList (PC) and My List → Upcoming → My AniList (phone and TV) list every show on your list with an episode coming.
+- **Rating a finished season** goes to that season's AniList entry, and shows with several seasons say which one the AniList line is about.
+- **Phone:** action labels stay on one line, and pages held sideways stay clear of the system buttons.
+
+## December 8, 2026 — Lumen 3.2.8
+
+**Android TV fixes**
+
+- The remote now reaches every button: the welcome screens, add-on packs, sources, More, the player (including skip intro) and watch parties.
+- Home keeps your place when you come back, and the selected chip and card are easier to see.
+- The phone remote opens the right pages on the TV.
+
+## December 7, 2026 — Lumen 3.2.7
+
+- **Updates:** on Android, installing an update carries on after you allow installs; on Windows, the downloaded update file is cleaned up; update notes no longer show stray formatting marks.
+
 ## December 7, 2026 – Lumen 3.2.6
 
 I'm sorry I was a lazy bum and forgot to fix a lot of bugs. Thank you for your patience! Most of this patch is dedicated to fixing bugs and adding a few new features.
