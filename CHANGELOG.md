@@ -2,12 +2,16 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 9, 2026 — Lumen 3.2.17
+
+- **Lumen AI:** smart search and genre picks are now labelled Lumen AI ("Picked with Lumen AI"). Nothing else changes: only your search text is sent, and every pick is checked against the catalogs.
+
 ## December 9, 2026 — Lumen 3.2.16
 
-**Genre mixes, picked with Claude**
+**Genre mixes, picked with Lumen AI**
 
-- **Titles that really are both:** genre tags are blunt (one romantic scene makes a film "Romance"). When you mix genres, Claude now picks titles that genuinely are all of them, shown first as "Picked with Claude", with everything tagged that way underneath. Every pick is checked against the catalogs, and a live-action film never shows up under Animation.
-- **Small genres filled in:** a genre with only a few titles gets more from Claude (computers).
+- **Titles that really are both:** genre tags are blunt (one romantic scene makes a film "Romance"). When you mix genres, Lumen AI now picks titles that genuinely are all of them, shown first as "Picked with Lumen AI", with everything tagged that way underneath. Every pick is checked against the catalogs, and a live-action film never shows up under Animation.
+- **Small genres filled in:** a genre with only a few titles gets more from Lumen AI (computers).
 
 ## December 9, 2026 — Lumen 3.2.15
 
@@ -151,14 +155,14 @@ I'm sorry I was a lazy bum and forgot to fix a lot of bugs. Thank you for your p
 
 ## November 28, 2026 — Lumen 3.2.2
 
-- **No more empty searches.** When a search finds nothing, or only loose matches, Lumen asks Claude, which also fixes spelling.
+- **No more empty searches.** When a search finds nothing, or only loose matches, Lumen AI steps in, which also fixes spelling.
 - **Describing a show works better**, e.g. "that one cartoon with the talking dog solving mysteries" finds Scooby-Doo.
 - **AI search no longer stops working after a while.**
 
 ## November 27, 2026 — Lumen 3.2.1
 
-- **AI search** — Describe something you half-remember: “that movie where a soldier keeps dying and waking up on the same day”, “the show with the guy who sells meth”. Lumen asks Claude for ideas and checks every title against its catalogs, so only real titles show up, marked “AI pick”. Only your search text is sent. Switch it off in Settings → Search.
-- **More search results** — Searches now show at least 20 results unless what you asked for is very specific. A title search adds “More like …” underneath, and Claude’s picks fill in the rest, always matched to what you searched.
+- **AI search** — Describe something you half-remember: “that movie where a soldier keeps dying and waking up on the same day”, “the show with the guy who sells meth”. Lumen AI suggests ideas, and Lumen checks every title against its catalogs, so only real titles show up, marked “AI pick”. Only your search text is sent. Switch it off in Settings → Search.
+- **More search results** — Searches now show at least 20 results unless what you asked for is very specific. A title search adds “More like …” underneath, and Lumen AI’s picks fill in the rest, always matched to what you searched.
 - **Sports streams start fast** — Lumen now finds sports streams its own way: it skips locked “upgrade” placeholders and ads, checks the best streams at the same time and plays the best picture that answers fastest. If one drops, it moves to the next working stream. A stream that is playing never shows a “couldn’t play” card.
 - **Finds the right game** — Better at finding the exact game in your sports add-ons: teams in either order, short names, college teams, dates, tournaments, races and fight cards. A game’s window lists its match streams and, separately, channels that may be showing it.
 - **Channels play in one tap** (Windows and Linux) — In Sports, picking a channel from your sports add-ons starts it straight away.
