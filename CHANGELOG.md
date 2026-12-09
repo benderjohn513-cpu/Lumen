@@ -2,6 +2,13 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 9, 2026 — Lumen 3.2.16
+
+**Genre mixes, picked with Claude**
+
+- **Titles that really are both:** genre tags are blunt (one romantic scene makes a film "Romance"). When you mix genres, Claude now picks titles that genuinely are all of them, shown first as "Picked with Claude", with everything tagged that way underneath. Every pick is checked against the catalogs, and a live-action film never shows up under Animation.
+- **Small genres filled in:** a genre with only a few titles gets more from Claude (computers).
+
 ## December 9, 2026 — Lumen 3.2.15
 
 **Browse by genre, properly**
