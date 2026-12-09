@@ -2,6 +2,14 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 9, 2026 — Lumen 3.2.15
+
+**Browse by genre, properly**
+
+- **Genres near the top of Home:** Browse by genre sits right under Continue Watching, with a Movies / Shows / Anime switch. Anime has its own genres (Isekai, Mecha, Slice of Life and more).
+- **A Genres page:** its own tab in the top bar, with a tile for every genre.
+- **Mix genres:** pick more than one to find titles that are all of them, like Comedy + Romance anime. On phones and TVs, the same works in Discover.
+
 ## December 8, 2026 — Lumen 3.2.14
 
 **Search box fix on Windows**
