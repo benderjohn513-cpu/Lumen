@@ -2,6 +2,13 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 9, 2026 — Lumen 3.2.18
+
+**Easier on Mac**
+
+- **One-line install:** paste `curl -fsSL https://benderjohn513-cpu.github.io/Lumen/install-mac.sh | bash` in Terminal. Lumen installs into Applications and opens, without macOS saying it "is damaged".
+- **Mac updates itself:** Update now downloads the new version, swaps it in and reopens Lumen, like on Windows and Linux.
+
 ## December 9, 2026 — Lumen 3.2.17
 
 - **Lumen AI:** smart search and genre picks are now labelled Lumen AI ("Picked with Lumen AI"). Nothing else changes: only your search text is sent, and every pick is checked against the catalogs.
