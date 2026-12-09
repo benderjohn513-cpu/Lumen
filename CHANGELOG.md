@@ -2,6 +2,10 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 9, 2026 — Lumen 3.2.20
+
+Small improvements 😭😭😭✌️✌️✌️(Look at the genre section)
+
 ## December 9, 2026 — Lumen 3.2.19
 
 **Add your own reading sources**
