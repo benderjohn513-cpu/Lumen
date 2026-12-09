@@ -2,6 +2,14 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 8, 2026 — Lumen 3.2.14
+
+**Search box fix on Windows**
+
+- **No more freezing:** clicking the search box at the top could make Windows think you were moving the window, so Lumen stopped responding to typing and clicks, and a double-click made the window jump to full size. Clicks there now always go to the search box; the window only moves when you hold and drag the empty part of the top bar.
+- **Both search boxes match:** typing in the search bar at the top also shows in the big box on the Search page.
+- **Mac and Linux:** the Quit button on the first-run terms screen now closes Lumen.
+
 ## December 8, 2026 — Lumen 3.2.13
 
 **mpv comes with Lumen everywhere**
