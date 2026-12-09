@@ -2,6 +2,14 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 9, 2026 — Lumen 3.2.19
+
+**Add your own reading sources**
+
+- **Your own manga and manhwa sites:** Read settings now has **Sources**. Paste a reading site's address and Lumen adds it next to its own sources, with browsing, search, chapters, downloads and new-chapter updates. Sites built on the common Madara and MangaThemesia templates work as they are.
+- **Source files for any other site:** a small Lumen source file (or a source server) tells Lumen where the titles, chapters and pages are. How to write one: [SOURCES.md](SOURCES.md). Sources are plain data; nothing in them runs inside Lumen.
+- **They follow you:** sources you add on the PC show up on your phone too, and the other way round, through Google Drive sync.
+
 ## December 9, 2026 — Lumen 3.2.18
 
 **Easier on Mac**
