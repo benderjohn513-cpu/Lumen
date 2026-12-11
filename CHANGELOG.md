@@ -2,6 +2,10 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 10, 2026 — Lumen 3.2.24
+
+- Streams should now play right away.
+
 ## December 9, 2026 — Lumen 3.2.21
 
 - Small fixes to the genre pages.
