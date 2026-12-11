@@ -2,6 +2,10 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 10, 2026 — Lumen 3.2.25
+
+- Mac and Linux: videos play in mpv again instead of the basic player.
+
 ## December 10, 2026 — Lumen 3.2.24
 
 - Streams should now play right away.
