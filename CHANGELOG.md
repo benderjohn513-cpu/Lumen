@@ -2,6 +2,11 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 12, 2026 — Lumen 3.2.26
+
+- Clannad: the ending songs are swapped: Clannad’s episodes now end with After Story’s song, and After Story’s with Clannad’s (the last episode keeps its own). Turn it off in Settings → Playback.
+- After Story episodes no longer open a Clannad episode by mistake.
+
 ## December 10, 2026 — Lumen 3.2.25
 
 - Mac and Linux: videos play in mpv again instead of the basic player.
