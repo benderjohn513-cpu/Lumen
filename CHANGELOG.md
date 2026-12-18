@@ -2,6 +2,13 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 18, 2026 — Lumen 3.2.29
+
+- A new look for genres: Browse by genre is now colour tiles. Tap a few to mix them, and the row underneath shows what you’d get. The old picture tiles are one switch away (Settings → Look → Genre look on computers, More → Home & sections on phones).
+- Genre pages, redone: a big title in the genres’ own colours, Popular / New / Top rated, and Lumen AI’s top picks with a one-line reason for each.
+- Top rated means top rated: it now uses IMDb ratings from well-known titles, so you get the classics instead of this week’s releases.
+- Phones: Smart Search uses Lumen’s full film list again, so searches like “best 90s sci-fi movies” give much better results.
+
 ## December 12, 2026 — Lumen 3.2.28
 
 - Fewer crashes on TV sticks and budget phones.
