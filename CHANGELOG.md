@@ -2,6 +2,12 @@
 
 Lumen also shows these notes inside the app, with screenshots, short clips and **Try it** buttons that take you straight to each feature.
 
+## December 21, 2026 — Lumen 3.2.31
+
+- Warnings before your subscriptions run out: Lumen tells you when Real-Debrid, TorBox or Sports Streams Premium is about to run out, with a pop-up once a day and a slim reminder bar on every page. Pick how early (3, 7 or 14 days) or turn it off under Subscriptions (Settings → Connections on PC, More on phones).
+- Track a key your add-ons don’t show: add your TorBox key or Sports Streams token under Subscriptions and Lumen counts the days for you.
+- Genre tiles now show pictures from the titles inside them, genre pages use the full width, and there's Surprise me, Hide watched and "Goes well with" (from 3.2.30).
+
 ## December 18, 2026 — Lumen 3.2.29
 
 - A new look for genres: Browse by genre is now colour tiles. Tap a few to mix them, and the row underneath shows what you’d get. The old picture tiles are one switch away (Settings → Look → Genre look on computers, More → Home & sections on phones).
